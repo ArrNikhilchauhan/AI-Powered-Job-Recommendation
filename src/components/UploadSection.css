@@ -1,0 +1,232 @@
+.upload-section {
+  padding: 40px 0;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 50px;
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+  color: #2d3748;
+  margin-bottom: 15px;
+}
+
+.section-header p {
+  font-size: 1.2rem;
+  color: #4a5568;
+  line-height: 1.6;
+}
+
+.upload-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.upload-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.upload-info h3 {
+  font-size: 1.8rem;
+  color: #2d3748;
+  margin-bottom: 25px;
+}
+
+.steps-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.step-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.step-number {
+  background-color: #e6eeff;
+  color: #4a6cf7;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-right: 15px;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.step-item p {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #4a5568;
+  line-height: 1.5;
+}
+
+.info-box {
+  background-color: #e6eeff;
+  border: 1px solid #c5d3ff;
+  border-radius: 12px;
+  padding: 15px;
+  display: flex;
+  align-items: flex-start;
+}
+
+.info-box svg {
+  width: 20px;
+  height: 20px;
+  fill: #4a6cf7;
+  margin-right: 12px;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.info-box p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #4a5568;
+  line-height: 1.5;
+}
+
+.upload-form {
+  flex: 1;
+  min-width: 300px;
+  max-width: 500px;
+}
+
+.file-upload-area {
+  border: 2px dashed #cbd5e0;
+  border-radius: 16px;
+  padding: 30px 20px;
+  text-align: center;
+  background-color: white;
+  transition: border-color 0.3s;
+  margin-bottom: 20px;
+}
+
+.file-upload-area:hover {
+  border-color: #4a6cf7;
+}
+
+.file-input {
+  display: none;
+}
+
+.upload-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+}
+
+.upload-label svg {
+  width: 60px;
+  height: 60px;
+  fill: none;
+  stroke: #a0aec0;
+  stroke-width: 1.5;
+  margin-bottom: 15px;
+}
+
+.file-info {
+  margin-bottom: 20px;
+}
+
+.file-info h4 {
+  font-size: 1.2rem;
+  color: #2d3748;
+  margin: 0 0 5px;
+}
+
+.file-info p {
+  font-size: 0.9rem;
+  color: #718096;
+  margin: 0;
+}
+
+.browse-button {
+  background-color: #4a6cf7;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.browse-button:hover {
+  background-color: #3a5bf0;
+}
+
+.error-message {
+  background-color: #fff5f5;
+  color: #e53e3e;
+  padding: 12px 15px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.error-message svg {
+  width: 20px;
+  height: 20px;
+  fill: #e53e3e;
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+
+.submit-button {
+  width: 100%;
+  background-color: #4a6cf7;
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.submit-button:disabled {
+  background-color: #a0aec0;
+  cursor: not-allowed;
+}
+
+.submit-button:hover:not(:disabled) {
+  background-color: #3a5bf0;
+}
+
+.loading-indicator {
+  display: flex;
+  align-items: center;
+}
+
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: spin 1s ease-in-out infinite;
+  margin-right: 10px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
